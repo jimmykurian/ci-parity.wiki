@@ -1,16 +1,16 @@
 ci-parity checks that GitHub Actions workflows run project commands through the task runner (Taskfile, make, just or mise) instead of calling tools inline, with a per-workflow baseline that only shrinks.
 
-The documentation lives in the repository's [`docs/`](https://github.com/jimmykurian/ci-parity/tree/main/docs) folder and is published at **<https://jimmykurian.github.io/ci-parity/>**, so it's reviewed and versioned with the code. This wiki points to it rather than copying it.
+The documentation lives in the repository's [`docs/`](https://github.com/jimmykurian/ci-parity/tree/main/docs) folder and is published at **<https://ci-parity.is-a.dev/>**, so it's reviewed and versioned with the code. This wiki points to it rather than copying it.
 
 ## Start here
 
 | | |
 | --- | --- |
-| [Getting started](https://jimmykurian.github.io/ci-parity/guides/getting-started/) | Install the CLI or the Action and read the first report |
-| [Configuring](https://jimmykurian.github.io/ci-parity/guides/configuring/) | Runners, allowed steps and the config file |
-| [Adopting with a baseline](https://jimmykurian.github.io/ci-parity/guides/baseline/) | Start on an existing repository and shrink the count |
-| [Rules](https://jimmykurian.github.io/ci-parity/rules/) | P001 to P005: what each catches and how to fix it |
-| [FAQ](https://jimmykurian.github.io/ci-parity/guides/faq/) | Common questions |
+| [Getting started](https://ci-parity.is-a.dev/guides/getting-started/) | Install the CLI or the Action and read the first report |
+| [Configuring](https://ci-parity.is-a.dev/guides/configuring/) | Runners, allowed steps and the config file |
+| [Adopting with a baseline](https://ci-parity.is-a.dev/guides/baseline/) | Start on an existing repository and shrink the count |
+| [Rules](https://ci-parity.is-a.dev/rules/) | P001 to P005: what each catches and how to fix it |
+| [FAQ](https://ci-parity.is-a.dev/guides/faq/) | Common questions |
 
 ## Project
 
